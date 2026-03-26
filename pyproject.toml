@@ -3,15 +3,12 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "my-package-name"
+name = "samarth-hello-package"   # ⚠️ MUST be unique
 version = "0.1.0"
 description = "My first Python package"
-authors = [
-  { name="Your Name", email="your@email.com" }
-]
 readme = "README.md"
+authors = [{name="Samarth Patil"}]
 requires-python = ">=3.7"
-dependencies = []
 
-[project.urls]
-"Homepage" = "https://github.com/yourusername/my-package"
+[tool.setuptools.packages.find]
+where = ["."]

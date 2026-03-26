@@ -1,0 +1,7 @@
+pyproject.toml
+my_package/__init__.py
+my_package/main.py
+samarth_hello_package.egg-info/PKG-INFO
+samarth_hello_package.egg-info/SOURCES.txt
+samarth_hello_package.egg-info/dependency_links.txt
+samarth_hello_package.egg-info/top_level.txt
